@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-800 -800 11355 10925" width="2800" height="2680">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+      markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    .wall { fill:#d0d0d0; stroke:#111; stroke-width:16; stroke-linejoin:miter; }
+    .col { fill:#111; stroke:#111; stroke-width:2; }
+    .win { fill:#ffffff; stroke:#111; stroke-width:10; }
+    .win-glass { stroke:#111; stroke-width:6; fill:none; }
+    .door-arc { fill:none; stroke:#444; stroke-width:8; stroke-dasharray:24 14; }
+    .door-leaf { stroke:#111; stroke-width:10; fill:none; }
+    .furn { fill:none; stroke:#111; stroke-width:9; }
+    .furn-thin { fill:none; stroke:#111; stroke-width:7; }
+    .furn-fill { fill:#f6f6f6; stroke:#111; stroke-width:8; }
+    .label { fill:#111; font-family:Arial, Helvetica, sans-serif; font-size:155px; font-weight:700; text-anchor:middle; }
+    .label-sm { fill:#222; font-family:Arial, Helvetica, sans-serif; font-size:115px; font-weight:600; text-anchor:middle; }
+    .dim { fill:#333; font-family:Arial, Helvetica, sans-serif; font-size:90px; text-anchor:middle; }
+    .dim-line { stroke:#555; stroke-width:5; fill:none; }
+    .circ { stroke:#333; stroke-width:9; fill:none; marker-end:url(#arrow); marker-start:url(#arrow); }
+    .circ-one { stroke:#333; stroke-width:9; fill:none; marker-end:url(#arrow); }
+  </style>
+  <rect x="-900" y="-900" width="11600" height="11200" fill="#ffffff"/>
+<rect class="wall" x="0.0" y="0.0" width="9755.0" height="200.0"/>
+<rect class="wall" x="0.0" y="9125.0" width="9755.0" height="200.0"/>
+<rect class="wall" x="0.0" y="0.0" width="200.0" height="9325.0"/>
+<rect class="wall" x="9555.0" y="0.0" width="200.0" height="9325.0"/>
+<rect class="wall" x="1770.0" y="200.0" width="120.0" height="2100.0"/>
+<rect class="wall" x="200.0" y="2300.0" width="380.0" height="120.0"/>
+<rect class="wall" x="1380.0" y="2300.0" width="510.0" height="120.0"/>
+<rect class="wall" x="1890.0" y="2300.0" width="480.0" height="120.0"/>
+<rect class="wall" x="3170.0" y="2300.0" width="1025.0" height="120.0"/>
+<rect class="wall" x="4195.0" y="200.0" width="120.0" height="2220.0"/>
+<rect class="wall" x="6285.0" y="2300.0" width="3270.0" height="120.0"/>
+<rect class="wall" x="6285.0" y="2420.0" width="120.0" height="900.0"/>
+<rect class="wall" x="6285.0" y="4220.0" width="120.0" height="3105.0"/>
+<rect class="wall" x="6285.0" y="7325.0" width="500.0" height="120.0"/>
+<rect class="wall" x="8585.0" y="7325.0" width="970.0" height="120.0"/>
+<rect class="wall" x="200.0" y="7325.0" width="320.0" height="120.0"/>
+<rect class="wall" x="2320.0" y="7325.0" width="425.0" height="120.0"/>
+<rect class="wall" x="2745.0" y="7325.0" width="3660.0" height="120.0"/>
+<rect class="wall" x="2745.0" y="7325.0" width="120.0" height="1800.0"/>
+<rect class="col" x="0.0" y="0.0" width="200.0" height="200.0"/>
+<rect class="col" x="9555.0" y="0.0" width="200.0" height="200.0"/>
+<rect class="col" x="0.0" y="9125.0" width="200.0" height="200.0"/>
+<rect class="col" x="9555.0" y="9125.0" width="200.0" height="200.0"/>
+<rect class="col" x="1750.0" y="200.0" width="200.0" height="200.0"/>
+<rect class="col" x="4175.0" y="200.0" width="200.0" height="200.0"/>
+<rect class="col" x="6265.0" y="2260.0" width="240.0" height="240.0"/>
+<rect class="col" x="6265.0" y="7265.0" width="240.0" height="200.0"/>
+<rect class="col" x="2705.0" y="7325.0" width="200.0" height="200.0"/>
+<rect class="col" x="9535.0" y="200.0" width="220.0" height="220.0"/>
+<rect class="col" x="9535.0" y="2260.0" width="220.0" height="220.0"/>
+<rect class="win" x="300.0" y="0.0" width="1370.0" height="200"/>
+<line class="win-glass" x1="350.0" y1="60.0" x2="1620.0" y2="60.0"/>
+<line class="win-glass" x1="350.0" y1="140.0" x2="1620.0" y2="140.0"/>
+<rect class="win" x="1990.0" y="0.0" width="2105.0" height="200"/>
+<line class="win-glass" x1="2040.0" y1="60.0" x2="4045.0" y2="60.0"/>
+<line class="win-glass" x1="2040.0" y1="140.0" x2="4045.0" y2="140.0"/>
+<rect fill="#ffffff" stroke="none" x="4595" y="0" width="1000" height="200"/>
+<rect class="win" x="9555.0" y="715.0" width="200" height="1100.0"/>
+<line class="win-glass" x1="9615.0" y1="765.0" x2="9615.0" y2="1765.0"/>
+<line class="win-glass" x1="9695.0" y1="765.0" x2="9695.0" y2="1765.0"/>
+<rect class="win" x="9555.0" y="4220.0" width="200" height="1800.0"/>
+<line class="win-glass" x1="9615.0" y1="4270.0" x2="9615.0" y2="5970.0"/>
+<line class="win-glass" x1="9695.0" y1="4270.0" x2="9695.0" y2="5970.0"/>
+<rect class="win" x="280.0" y="9125.0" width="2385.0" height="200"/>
+<line class="win-glass" x1="330.0" y1="9185.0" x2="2615.0" y2="9185.0"/>
+<line class="win-glass" x1="330.0" y1="9265.0" x2="2615.0" y2="9265.0"/>
+<rect class="win" x="6365.0" y="9125.0" width="2990.0" height="200"/>
+<line class="win-glass" x1="6415.0" y1="9185.0" x2="9305.0" y2="9185.0"/>
+<line class="win-glass" x1="6415.0" y1="9265.0" x2="9305.0" y2="9265.0"/>
+<rect class="win" x="0.0" y="2820.0" width="200" height="2200.0"/>
+<line class="win-glass" x1="60.0" y1="2870.0" x2="60.0" y2="4970.0"/>
+<line class="win-glass" x1="140.0" y1="2870.0" x2="140.0" y2="4970.0"/>
+<line class="door-leaf" x1="4595.0" y1="200.0" x2="4595.0" y2="1120.0"/>
+<path class="door-arc" d="M 5515.0 200.0 A 920 920 0 0 1 4595.0 1120.0"/>
+<line class="door-leaf" x1="1380.0" y1="2300.0" x2="1380.0" y2="1500.0"/>
+<path class="door-arc" d="M 580.0 2300.0 A 800 800 0 0 1 1380.0 1500.0"/>
+<line class="door-leaf" x1="2370.0" y1="2300.0" x2="2370.0" y2="1500.0"/>
+<path class="door-arc" d="M 3170.0 2300.0 A 800 800 0 0 0 2370.0 1500.0"/>
+<line class="door-leaf" x1="6405.0" y1="3320.0" x2="7305.0" y2="3320.0"/>
+<path class="door-arc" d="M 6405.0 4220.0 A 900 900 0 0 0 7305.0 3320.0"/>
+<line class="door-leaf" x1="520" y1="7325" x2="2320" y2="7325"/>
+<line class="door-leaf" x1="6785" y1="7325" x2="8585" y2="7325"/>
+<rect class="furn-fill" x="250.0" y="480.0" width="400" height="680"/>
+<rect class="furn" x="250.0" y="561.6" width="112.0" height="516.8"/>
+<ellipse class="furn" cx="482.0" cy="820.0" rx="120.0" ry="190.4"/>
+<rect class="furn" x="810.0" y="280.0" width="900" height="900"/>
+<line class="furn-thin" x1="810.0" y1="280.0" x2="1710.0" y2="1180.0"/>
+<line class="furn-thin" x1="1710.0" y1="280.0" x2="810.0" y2="1180.0"/>
+<circle class="furn-thin" cx="1580.0" cy="410.0" r="45"/>
+<rect class="furn-fill" x="1270.0" y="1250.0" width="520" height="400"/>
+<ellipse class="furn" cx="1530.0" cy="1450.0" rx="176.8" ry="120.0"/>
+<rect class="furn-fill" x="3695.0" y="600.0" width="430" height="1100"/>
+<rect class="furn" x="3235.0" y="850.0" width="400" height="450"/>
+<rect class="furn-fill" x="4355.0" y="480.0" width="600" height="1740.0"/>
+<rect class="furn" x="4425.0" y="600.0" width="460" height="400"/>
+<ellipse class="furn" cx="4655.0" cy="800.0" rx="140" ry="110"/>
+<rect class="furn" x="4395.0" y="1600.0" width="520" height="560"/>
+<circle class="furn-thin" cx="4525.0" cy="1740.0" r="52"/>
+<circle class="furn-thin" cx="4745.0" cy="1740.0" r="52"/>
+<circle class="furn-thin" cx="4525.0" cy="1960.0" r="52"/>
+<circle class="furn-thin" cx="4745.0" cy="1960.0" r="52"/>
+<rect class="furn-fill" x="8905.0" y="1650.0" width="620" height="620"/>
+<line class="furn-thin" x1="9215.0" y1="1670.0" x2="9215.0" y2="2250.0"/>
+<rect class="furn-fill" x="360.0" y="2920.0" width="880.0" height="2200.0"/>
+<rect class="furn" x="360.0" y="2920.0" width="120" height="2200.0"/>
+<rect class="furn" x="480.0" y="2920.0" width="760.0" height="90"/>
+<rect class="furn" x="480.0" y="5030.0" width="760.0" height="90"/>
+<line class="furn-thin" x1="480.0" y1="3653.3" x2="1240.0" y2="3653.3"/>
+<line class="furn-thin" x1="480.0" y1="4386.7" x2="1240.0" y2="4386.7"/>
+<rect class="furn-fill" x="1360.0" y="3520.0" width="800" height="520"/>
+<rect class="furn-fill" x="5865.0" y="4570.0" width="380.0" height="1800.0"/>
+<rect class="furn" x="5925.0" y="4610.0" width="260.0" height="1720.0"/>
+<rect class="furn-fill" x="2492.5" y="5725.0" width="1500.0" height="900.0"/>
+<rect class="furn" x="2542.5" y="5280.0" width="400" height="400"/>
+<rect class="furn" x="2542.5" y="6670.0" width="400" height="400"/>
+<rect class="furn" x="3042.5" y="5280.0" width="400" height="400"/>
+<rect class="furn" x="3042.5" y="6670.0" width="400" height="400"/>
+<rect class="furn" x="3542.5" y="5280.0" width="400" height="400"/>
+<rect class="furn" x="3542.5" y="6670.0" width="400" height="400"/>
+<rect class="furn-fill" x="7080.0" y="2970.0" width="1800.0" height="2000.0"/>
+<rect class="furn" x="7080.0" y="2970.0" width="1800.0" height="130"/>
+<rect class="furn-thin" x="7150.0" y="3150.0" width="1660.0" height="840.0"/>
+<rect class="furn-fill" x="6580.0" y="3010.0" width="450" height="400"/>
+<rect class="furn-fill" x="8930.0" y="3010.0" width="450" height="400"/>
+<rect class="furn-fill" x="6455.0" y="4920.0" width="600.0" height="2155.0"/>
+<line class="furn-thin" x1="6475.0" y1="5638.3" x2="7035.0" y2="5638.3"/>
+<line class="furn-thin" x1="6475.0" y1="6356.7" x2="7035.0" y2="6356.7"/>
+<rect class="furn-fill" x="300.0" y="7795.0" width="600" height="600"/>
+<circle class="furn" cx="600.0" cy="8095.0" r="180.0"/>
+<circle class="furn-thin" cx="600.0" cy="8095.0" r="96.0"/>
+<text class="label" x="985.0" y="1770.0">Bathroom</text>
+<text class="label-sm" x="3042.5" y="2100.0">Study</text>
+<text class="label" x="5700.0" y="1300.0">Kitchen</text>
+<text class="label" x="2360.0" y="4020.0">Living Room</text>
+<text class="label" x="4842.5" y="6175.0">Dining Room</text>
+<text class="label" x="8000.0" y="5870.0">Bedroom</text>
+<text class="label" x="1472.5" y="8335.0">Balcony</text>
+<text class="label" x="7920.0" y="8335.0">Balcony</text>
+<path class="circ-one" d="M 5015.0 260.0 L 5015.0 2700.0"/>
+<path class="circ" d="M 3492.5 2800.0 L 3492.5 5525.0"/>
+<path class="circ-one" d="M 5735.0 3770.0 L 6855.0 3770.0"/>
+<path class="circ-one" d="M 960.0 2920.0 L 960.0 2240.0"/>
+<path class="circ-one" d="M 1420.0 7025.0 L 1420.0 7745.0"/>
+<path class="circ-one" d="M 7685.0 7025.0 L 7685.0 7625.0"/>
+<path class="circ-one" d="M 3492.5 5220.0 L 3242.5 5525.0"/>
+<line class="dim-line" x1="0.0" y1="-400.0" x2="9755.0" y2="-400.0"/>
+<line class="dim-line" x1="0.0" y1="-470.0" x2="0.0" y2="-330.0"/>
+<line class="dim-line" x1="9755.0" y1="-470.0" x2="9755.0" y2="-330.0"/>
+<text class="dim" x="4877.5" y="-436.0">9755</text>
+<line class="dim-line" x1="0.0" y1="-180.0" x2="1830.0" y2="-180.0"/>
+<line class="dim-line" x1="0.0" y1="-250.0" x2="0.0" y2="-110.0"/>
+<line class="dim-line" x1="1830.0" y1="-250.0" x2="1830.0" y2="-110.0"/>
+<text class="dim" x="915.0" y="-216.0">1570</text>
+<line class="dim-line" x1="1890.0" y1="-180.0" x2="4195.0" y2="-180.0"/>
+<line class="dim-line" x1="1890.0" y1="-250.0" x2="1890.0" y2="-110.0"/>
+<line class="dim-line" x1="4195.0" y1="-250.0" x2="4195.0" y2="-110.0"/>
+<text class="dim" x="3042.5" y="-216.0">2305</text>
+<line class="dim-line" x1="6285.0" y1="-180.0" x2="9755.0" y2="-180.0"/>
+<line class="dim-line" x1="6285.0" y1="-250.0" x2="6285.0" y2="-110.0"/>
+<line class="dim-line" x1="9755.0" y1="-250.0" x2="9755.0" y2="-110.0"/>
+<text class="dim" x="8020.0" y="-216.0">3270</text>
+<line class="dim-line" x1="4315.0" y1="280.0" x2="9755.0" y2="280.0"/>
+<line class="dim-line" x1="4315.0" y1="210.0" x2="4315.0" y2="350.0"/>
+<line class="dim-line" x1="9755.0" y1="210.0" x2="9755.0" y2="350.0"/>
+<text class="dim" x="7035.0" y="244.0">5440</text>
+<line class="dim-line" x1="200.0" y1="9625.0" x2="2745.0" y2="9625.0"/>
+<line class="dim-line" x1="200.0" y1="9555.0" x2="200.0" y2="9695.0"/>
+<line class="dim-line" x1="2745.0" y1="9555.0" x2="2745.0" y2="9695.0"/>
+<text class="dim" x="1472.5" y="9589.0">2545</text>
+<line class="dim-line" x1="6285.0" y1="9625.0" x2="9555.0" y2="9625.0"/>
+<line class="dim-line" x1="6285.0" y1="9555.0" x2="6285.0" y2="9695.0"/>
+<line class="dim-line" x1="9555.0" y1="9555.0" x2="9555.0" y2="9695.0"/>
+<text class="dim" x="7920.0" y="9589.0">3270</text>
+<line class="dim-line" x1="200.0" y1="2640.0" x2="6285.0" y2="2640.0"/>
+<line class="dim-line" x1="200.0" y1="2570.0" x2="200.0" y2="2710.0"/>
+<line class="dim-line" x1="6285.0" y1="2570.0" x2="6285.0" y2="2710.0"/>
+<text class="dim" x="3242.5" y="2604.0">6085</text>
+<line class="dim-line" x1="10135.0" y1="0.0" x2="10135.0" y2="9325.0"/>
+<line class="dim-line" x1="10065.0" y1="0.0" x2="10205.0" y2="0.0"/>
+<line class="dim-line" x1="10065.0" y1="9325.0" x2="10205.0" y2="9325.0"/>
+<text class="dim" x="10095.0" y="4662.5" transform="rotate(-90 10095.0 4662.5)">9325</text>
+<line class="dim-line" x1="9915.0" y1="2420.0" x2="9915.0" y2="7325.0"/>
+<line class="dim-line" x1="9845.0" y1="2420.0" x2="9985.0" y2="2420.0"/>
+<line class="dim-line" x1="9845.0" y1="7325.0" x2="9985.0" y2="7325.0"/>
+<text class="dim" x="9875.0" y="4872.5" transform="rotate(-90 9875.0 4872.5)">4905</text>
+<line class="dim-line" x1="-180.0" y1="200.0" x2="-180.0" y2="2300.0"/>
+<line class="dim-line" x1="-250.0" y1="200.0" x2="-110.0" y2="200.0"/>
+<line class="dim-line" x1="-250.0" y1="2300.0" x2="-110.0" y2="2300.0"/>
+<text class="dim" x="-220.0" y="1250.0" transform="rotate(-90 -220.0 1250.0)">2100</text>
+<line class="dim-line" x1="-180.0" y1="7445.0" x2="-180.0" y2="9325.0"/>
+<line class="dim-line" x1="-250.0" y1="7445.0" x2="-110.0" y2="7445.0"/>
+<line class="dim-line" x1="-250.0" y1="9325.0" x2="-110.0" y2="9325.0"/>
+<text class="dim" x="-220.0" y="8385.0" transform="rotate(-90 -220.0 8385.0)">1880</text>
+<line class="dim-line" x1="-180.0" y1="2420.0" x2="-180.0" y2="6140.0"/>
+<line class="dim-line" x1="-250.0" y1="2420.0" x2="-110.0" y2="2420.0"/>
+<line class="dim-line" x1="-250.0" y1="6140.0" x2="-110.0" y2="6140.0"/>
+<text class="dim" x="-220.0" y="4280.0" transform="rotate(-90 -220.0 4280.0)">3720</text>
+</svg>
