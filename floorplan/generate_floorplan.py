@@ -334,9 +334,14 @@ def build():
     p.append(wall(kit_x1, kit_y0, IW, 200))
     p.append(wall(kit_x1, kit_y0 + 200 + 1000, IW, kit_y1 - (kit_y0 + 200 + 1000)))
 
-    # Living / balcony separator with opening
+    # Living / balcony separator with openings (left service + right living)
+    left_open_w = 1800
+    left_open_x = balc_l_x0 + (BALC_L_W - left_open_w) / 2
     open_x = balc_r_x0 + (BALC_R_W - BALC_OPEN) / 2
-    p.append(wall(0, liv_y1, open_x, WALL_BALC))
+    # West stub → left opening → mid (through kitchen bay) → right opening → east stub
+    p.append(wall(0, liv_y1, left_open_x, WALL_BALC))
+    p.append(wall(left_open_x + left_open_w, liv_y1,
+                  open_x - (left_open_x + left_open_w), WALL_BALC))
     p.append(wall(open_x + BALC_OPEN, liv_y1, W - (open_x + BALC_OPEN), WALL_BALC))
 
     # Balcony separators
@@ -386,6 +391,8 @@ def build():
     p.append(door_swing(bath_door_x, mid_y1, DOOR_S, "S", -1))
     p.append(door_swing(study_door_x, mid_y1, DOOR_S, "S", 1))
     p.append(door_swing(bed_x1 + IW, bed_door_y, DOOR, "W", 1))
+    p.append(f'<line class="door-leaf" x1="{left_open_x}" y1="{liv_y1}" '
+             f'x2="{left_open_x+left_open_w}" y2="{liv_y1}"/>\n')
     p.append(f'<line class="door-leaf" x1="{open_x}" y1="{liv_y1}" '
              f'x2="{open_x+BALC_OPEN}" y2="{liv_y1}"/>\n')
     p.append(f'<line class="door-leaf" x1="{kit_x1}" y1="{kit_y0+200}" '
@@ -420,7 +427,9 @@ def build():
     else:
         p.append(nightstand(bed_fx + bed_w + 50, bed_fy + bed_d - 450))
     ward_h = 600
-    ward_w = min(1400, bed_x1 - bed_x0 - 2 * CLR)
+    # Keep wardrobe clear of left balcony sliding opening
+    ward_w = min(700, left_open_x - (bed_x0 + CLR) - 80)
+    ward_w = max(500, ward_w)
     p.append(wardrobe(bed_x0 + CLR, bed_y1 - CLR - ward_h, ward_w, ward_h))
 
     # Living sofa against west living wall, north of kitchen
