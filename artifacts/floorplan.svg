@@ -1,0 +1,452 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500" style="background-color: #FFFFFF; font-family: 'Microsoft YaHei', 'SimHei', sans-serif;">
+
+    <defs>
+        <!-- Arrow marker for circulation lines -->
+        <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#E67E22" />
+        </marker>
+        <marker id="arrow-blue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#3498DB" />
+        </marker>
+        <!-- Hanger pattern for wardrobe -->
+        <pattern id="hanger" width="40" height="20" patternUnits="userSpaceOnUse">
+            <path d="M 10 18 L 20 8 L 30 18 M 20 8 C 20 5, 23 5, 23 8" fill="none" stroke="#BDC3C7" stroke-width="1"/>
+        </pattern>
+        <!-- Wall hatching style -->
+        <pattern id="wall-hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="10" stroke="#BDC3C7" stroke-width="1.5" />
+        </pattern>
+    </defs>
+    
+  <!-- Outer Sheet Borders -->
+  <rect x="40" y="40" width="1920" height="1420" fill="none" stroke="#000000" stroke-width="2.5" />
+  <rect x="52" y="52" width="1896" height="1396" fill="none" stroke="#000000" stroke-width="1.2" />
+  <!-- Title Block vertical divider -->
+  <line x1="1650" y1="52" x2="1650" y2="1448" stroke="#000000" stroke-width="1.5" />
+  <!-- Title Block Details -->
+  <line x1="1650" y1="220" x2="1948" y2="220" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="360" x2="1948" y2="360" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="500" x2="1948" y2="500" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="640" x2="1948" y2="640" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="780" x2="1948" y2="780" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="920" x2="1948" y2="920" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="1060" x2="1948" y2="1060" stroke="#000000" stroke-width="1.2" />
+  <line x1="1650" y1="1200" x2="1948" y2="1200" stroke="#000000" stroke-width="1.2" />
+  <text x="1800" y="110" font-size="44" font-weight="900" text-anchor="middle" letter-spacing="10" fill="#000000">WHY</text>
+  <text x="1800" y="155" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2" fill="#000000">为什么设计事务所</text>
+  <text x="1800" y="180" font-size="11" font-weight="500" text-anchor="middle" letter-spacing="1" fill="#7F8C8D">WHY ARCHITECTS STUDIO</text>
+  <text x="1670" y="260" font-size="14" fill="#7F8C8D">项目名称 / PROJECT</text>
+  <text x="1800" y="305" font-size="24" font-weight="bold" text-anchor="middle" fill="#2C3E50">5555 室内设计</text>
+  <text x="1670" y="400" font-size="14" fill="#7F8C8D">图纸名称 / DRAWING TITLE</text>
+  <text x="1800" y="445" font-size="22" font-weight="bold" text-anchor="middle" fill="#2C3E50">家具平面布置图</text>
+  <text x="1800" y="470" font-size="12" font-weight="bold" text-anchor="middle" fill="#7F8C8D">FURNITURE LAYOUT PLAN</text>
+  <text x="1670" y="540" font-size="14" fill="#7F8C8D">设计人 / DESIGNER</text>
+  <text x="1800" y="590" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">平面布置 Agent</text>
+  <text x="1670" y="680" font-size="14" fill="#7F8C8D">图纸比例 / SCALE</text>
+  <text x="1740" y="735" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">1:50</text>
+  <text x="1820" y="680" font-size="14" fill="#7F8C8D">单位 / UNIT</text>
+  <text x="1880" y="735" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">mm</text>
+  <line x1="1810" y1="640" x2="1810" y2="780" stroke="#000000" stroke-width="1" />
+  <text x="1670" y="820" font-size="14" fill="#7F8C8D">日期 / DATE</text>
+  <text x="1800" y="870" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">2026.08.10</text>
+  <text x="1670" y="960" font-size="14" fill="#7F8C8D">图号 / SHEET NO.</text>
+  <text x="1800" y="1015" font-size="28" font-weight="bold" text-anchor="middle" fill="#E74C3C">A-01</text>
+  <text x="1670" y="1100" font-size="14" fill="#7F8C8D">说明 / NOTES</text>
+  <text x="1670" y="1135" font-size="12" fill="#7F8C8D">1. 承重墙体严禁进行任何开洞或拆除。</text>
+  <text x="1670" y="1160" font-size="12" fill="#7F8C8D">2. 家具尺寸均为国家标准常用规范尺寸。</text>
+  <text x="1670" y="1185" font-size="12" fill="#7F8C8D">3. 现场施工前必须进行精确尺寸复核。</text>
+  <text x="1800" y="1415" font-size="11" font-weight="bold" text-anchor="middle" fill="#BDC3C7">© WHY DESIGN STUDIO ALL RIGHTS RESERVED</text>
+  <!-- Apartment Wall Elements -->
+  <rect x="320.0" y="180.0" width="963.05" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="320.0" y="180.0" width="963.05" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="320.0" y="206.4" width="26.4" height="964.15" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="320.0" y="206.4" width="26.4" height="964.15" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="320.0" y="1170.55" width="353.65" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="320.0" y="1170.55" width="353.65" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="673.65" y="1170.55" width="13.2" height="110.0" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="673.65" y="1170.55" width="13.2" height="110.0" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="673.65" y="1280.55" width="22.0" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="673.65" y="1280.55" width="22.0" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="320.0" y="1280.55" width="26.4" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="320.0" y="1280.55" width="26.4" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="695.65" y="1280.55" width="271.7" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="695.65" y="1280.55" width="271.7" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="967.35" y="1170.55" width="370.7" height="26.4" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="967.35" y="1170.55" width="370.7" height="26.4" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="1338.05" y="206.4" width="26.4" height="964.15" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="1338.05" y="206.4" width="26.4" height="964.15" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="346.4" y="748.15" width="327.25" height="13.2" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="346.4" y="748.15" width="327.25" height="13.2" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="346.4" y="469.85" width="327.25" height="13.2" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="346.4" y="469.85" width="327.25" height="13.2" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="673.65" y="206.4" width="13.2" height="541.75" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="673.65" y="206.4" width="13.2" height="541.75" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="673.65" y="761.35" width="13.2" height="409.2" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="673.65" y="761.35" width="13.2" height="409.2" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="544.4" y="483.05" width="13.2" height="265.1" fill="#D5DBDB" stroke="#2C3E50" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="544.4" y="483.05" width="13.2" height="265.1" fill="url(#wall-hatch)" opacity="0.3" />
+  <rect x="686.85" y="206.4" width="66.0" height="66.0" fill="#95A5A6" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="686.85" y1="206.4" x2="752.85" y2="272.4" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="686.85" y1="272.4" x2="752.85" y2="206.4" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="1283.05" y="206.4" width="55.0" height="55.0" fill="#95A5A6" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="1283.05" y1="206.4" x2="1338.05" y2="261.4" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="1283.05" y1="261.4" x2="1338.05" y2="206.4" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Windows (CAD 4-line standard) -->
+  <rect x="430.0" y="180.0" width="165.0" height="26.4" fill="#EBF5FB" stroke="none" />
+  <line x1="430.0" y1="180.0" x2="595.0" y2="180.0" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="430.0" y1="188.712" x2="595.0" y2="188.712" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="430.0" y1="197.424" x2="595.0" y2="197.424" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="430.0" y1="206.4" x2="595.0" y2="206.4" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="430.0" y1="180.0" x2="430.0" y2="206.4" stroke="#2C3E50" stroke-width="2" />
+  <line x1="595.0" y1="180.0" x2="595.0" y2="206.4" stroke="#2C3E50" stroke-width="2" />
+  <rect x="1068.0" y="180.0" width="132.0" height="26.4" fill="#EBF5FB" stroke="none" />
+  <line x1="1068.0" y1="180.0" x2="1200.0" y2="180.0" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="1068.0" y1="188.712" x2="1200.0" y2="188.712" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="1068.0" y1="197.424" x2="1200.0" y2="197.424" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="1068.0" y1="206.4" x2="1200.0" y2="206.4" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="1068.0" y1="180.0" x2="1068.0" y2="206.4" stroke="#2C3E50" stroke-width="2" />
+  <line x1="1200.0" y1="180.0" x2="1200.0" y2="206.4" stroke="#2C3E50" stroke-width="2" />
+  <rect x="320.0" y="554.0" width="26.4" height="110.0" fill="#EBF5FB" stroke="none" />
+  <line x1="320.0" y1="554.0" x2="320.0" y2="664.0" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="328.712" y1="554.0" x2="328.712" y2="664.0" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="337.424" y1="554.0" x2="337.424" y2="664.0" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="346.4" y1="554.0" x2="346.4" y2="664.0" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="320.0" y1="554.0" x2="346.4" y2="554.0" stroke="#2C3E50" stroke-width="2" />
+  <line x1="320.0" y1="664.0" x2="346.4" y2="664.0" stroke="#2C3E50" stroke-width="2" />
+  <rect x="1046.0" y="1170.55" width="220.0" height="26.4" fill="#EBF5FB" stroke="none" />
+  <line x1="1046.0" y1="1170.55" x2="1266.0" y2="1170.55" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="1046.0" y1="1179.262" x2="1266.0" y2="1179.262" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="1046.0" y1="1187.974" x2="1266.0" y2="1187.974" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="1046.0" y1="1196.95" x2="1266.0" y2="1196.95" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="1046.0" y1="1170.55" x2="1046.0" y2="1196.95" stroke="#2C3E50" stroke-width="2" />
+  <line x1="1266.0" y1="1170.55" x2="1266.0" y2="1196.95" stroke="#2C3E50" stroke-width="2" />
+  <rect x="430.0" y="1280.55" width="165.0" height="26.4" fill="#EBF5FB" stroke="none" />
+  <line x1="430.0" y1="1280.55" x2="595.0" y2="1280.55" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="430.0" y1="1289.262" x2="595.0" y2="1289.262" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="430.0" y1="1297.974" x2="595.0" y2="1297.974" stroke="#3498DB" stroke-width="1.5" />
+  <line x1="430.0" y1="1306.95" x2="595.0" y2="1306.95" stroke="#2C3E50" stroke-width="2.5" />
+  <line x1="430.0" y1="1280.55" x2="430.0" y2="1306.95" stroke="#2C3E50" stroke-width="2" />
+  <line x1="595.0" y1="1280.55" x2="595.0" y2="1306.95" stroke="#2C3E50" stroke-width="2" />
+  <!-- Doors (Swing and Sliding CAD Symbols) -->
+  <!-- Second Bedroom Door -->
+  <line x1="595.0" y1="483.05" x2="595.0" y2="576.55" stroke="#2C3E50" stroke-width="2.5" />
+  <path d="M 688.5 483.05 A 93.5 93.5 0 0 1 595.0 576.55" fill="none" stroke="#7F8C8D" stroke-width="1.2" stroke-dasharray="3,3" />
+  <rect x="595.0" y="469.85" width="93.5" height="13.2" fill="#FFFFFF" stroke="none" />
+  <line x1="595.0" y1="469.85" x2="595.0" y2="483.05" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="688.5" y1="469.85" x2="688.5" y2="483.05" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Bathroom 1 Door -->
+  <line x1="544.4" y1="730.0" x2="461.9" y2="730.0" stroke="#2C3E50" stroke-width="2.5" />
+  <path d="M 544.4 647.5 A 82.5 82.5 0 0 0 461.9 730.0" fill="none" stroke="#7F8C8D" stroke-width="1.2" stroke-dasharray="3,3" />
+  <rect x="544.4" y="647.5" width="13.2" height="82.5" fill="#FFFFFF" stroke="none" />
+  <line x1="544.4" y1="647.5" x2="557.6" y2="647.5" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="544.4" y1="730.0" x2="557.6" y2="730.0" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Bathroom 2 Door -->
+  <line x1="673.65" y1="730.0" x2="591.15" y2="730.0" stroke="#2C3E50" stroke-width="2.5" />
+  <path d="M 673.65 647.5 A 82.5 82.5 0 0 0 591.15 730.0" fill="none" stroke="#7F8C8D" stroke-width="1.2" stroke-dasharray="3,3" />
+  <rect x="673.65" y="647.5" width="13.2" height="82.5" fill="#FFFFFF" stroke="none" />
+  <line x1="673.65" y1="647.5" x2="686.85" y2="647.5" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="673.65" y1="730.0" x2="686.85" y2="730.0" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Master Bedroom Door -->
+  <line x1="595.0" y1="761.35" x2="595.0" y2="854.85" stroke="#2C3E50" stroke-width="2.5" />
+  <path d="M 688.5 761.35 A 93.5 93.5 0 0 1 595.0 854.85" fill="none" stroke="#7F8C8D" stroke-width="1.2" stroke-dasharray="3,3" />
+  <rect x="595.0" y="748.15" width="93.5" height="13.2" fill="#FFFFFF" stroke="none" />
+  <line x1="595.0" y1="748.15" x2="595.0" y2="761.35" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="688.5" y1="748.15" x2="688.5" y2="761.35" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Main Entrance Door -->
+  <line x1="760.0" y1="1170.55" x2="870.0" y2="1170.55" stroke="#2C3E50" stroke-width="3" />
+  <path d="M 760.0 1060.55 A 110.0 110.0 0 0 1 870.0 1170.55" fill="none" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="4,4" />
+  <rect x="760.0" y="1170.55" width="110.0" height="26.4" fill="#FFFFFF" stroke="none" />
+  <line x1="760.0" y1="1170.55" x2="760.0" y2="1196.95" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="870.0" y1="1170.55" x2="870.0" y2="1196.95" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Balcony Sliding Door -->
+  <rect x="379.4" y="1170.55" width="261.25" height="26.4" fill="#FFFFFF" stroke="none" />
+  <line x1="379.4" y1="1170.55" x2="379.4" y2="1196.95" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="640.65" y1="1170.55" x2="640.65" y2="1196.95" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="379.4" y="1174.51" width="135.85" height="7.919999999999999" fill="#EBF5FB" stroke="#2C3E50" stroke-width="1" />
+  <rect x="504.79999999999995" y="1185.07" width="135.85" height="7.919999999999999" fill="#EBF5FB" stroke="#2C3E50" stroke-width="1" />
+  <!-- Furniture Layout Symbols -->
+  <!-- Master Bed -->
+  <rect x="358.5" y="855.95" width="220.0" height="198.0" rx="10" ry="10" fill="#FDFEFE" stroke="#2C3E50" stroke-width="2" />
+  <rect x="358.5" y="855.95" width="11.0" height="198.0" fill="#EAEDED" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="375.0" y="866.95" width="55.0" height="77.0" rx="5" ry="5" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <rect x="375.0" y="965.95" width="55.0" height="77.0" rx="5" ry="5" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <line x1="441.0" y1="855.95" x2="441.0" y2="1053.95" stroke="#2C3E50" stroke-width="1.2" />
+  <path d="M 441.0 855.95 Q 463.0 954.95, 441.0 1053.95" fill="none" stroke="#2C3E50" stroke-width="1.2" />
+  <rect x="358.5" y="800.95" width="55.0" height="44.0" rx="3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="386.0" cy="839.45" r="3" fill="#2C3E50" />
+  <rect x="358.5" y="1064.95" width="55.0" height="44.0" rx="3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="386.0" cy="1070.45" r="3" fill="#2C3E50" />
+  <!-- Master Bed Wardrobe -->
+  <rect x="607.65" y="768.5" width="66.0" height="220.0" fill="url(#hanger)" stroke="#2C3E50" stroke-width="1.8" />
+  <line x1="607.65" y1="878.5" x2="673.65" y2="878.5" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="668.15" y="823.5" width="3.3" height="16.5" rx="2" fill="#2C3E50" />
+  <rect x="668.15" y="911.5" width="3.3" height="16.5" rx="2" fill="#2C3E50" />
+  <!-- Washing Machine -->
+  <rect x="351.9" y="1181.55" width="77.0" height="88.0" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <circle cx="390.4" cy="1225.55" r="27.5" fill="none" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="390.4" cy="1225.55" r="22.0" fill="#EBF5FB" stroke="#2C3E50" stroke-width="1" />
+  <rect x="360.7" y="1190.35" width="16.5" height="6.6" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="415.7" cy="1193.6499999999999" r="4" fill="#2C3E50" />
+  <!-- Second Bedroom Bed -->
+  <rect x="358.5" y="215.75" width="220.0" height="132.0" rx="8" fill="#FDFEFE" stroke="#2C3E50" stroke-width="2" />
+  <rect x="358.5" y="215.75" width="11.0" height="132.0" fill="#EAEDED" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="375.0" y="243.25" width="55.0" height="77.0" rx="5" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <line x1="441.0" y1="215.75" x2="441.0" y2="347.75" stroke="#2C3E50" stroke-width="1.2" />
+  <rect x="358.5" y="353.25" width="55.0" height="44.0" rx="3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="386.0" cy="375.25" r="3" fill="#2C3E50" />
+  <!-- Desk -->
+  <rect x="441.0" y="403.85" width="110.0" height="66.0" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <rect x="474.0" y="410.45000000000005" width="44.0" height="4.4" fill="#34495E" stroke="none" />
+  <rect x="468.5" y="436.85" width="55.0" height="13.2" rx="2" fill="#BDC3C7" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="496.0" cy="491.85" r="22.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <path d="M 476.2 483.05 A 22.0 22.0 0 0 1 515.8 483.05" fill="none" stroke="#2C3E50" stroke-width="2" />
+  <!-- Second Bedroom Wardrobe -->
+  <rect x="607.65" y="337.85" width="66.0" height="121.0" fill="url(#hanger)" stroke="#2C3E50" stroke-width="1.8" />
+  <line x1="607.65" y1="398.35" x2="673.65" y2="398.35" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Shower Area -->
+  <rect x="351.9" y="488.55" width="104.5" height="104.5" fill="#EBF5FB" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="351.9" y1="593.05" x2="456.4" y2="488.55" stroke="#3498DB" stroke-width="2" />
+  <circle cx="435.5" cy="509.45" r="8.8" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <path d="M 431.5 505.45 L 439.5 513.45 M 431.5 513.45 L 439.5 505.45" stroke="#2C3E50" stroke-width="0.8" />
+  <circle cx="372.79999999999995" cy="509.45" r="11.0" fill="#2C3E50" />
+  <path d="M 372.79999999999995 509.45 L 383.25 519.9" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Master Toilet -->
+  <rect x="351.9" y="609.0" width="44.0" height="22.0" rx="3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <ellipse cx="373.9" cy="658.5" rx="21.119999999999997" ry="25.3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <ellipse cx="373.9" cy="658.5" rx="15.399999999999999" ry="18.7" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <!-- Master Basin -->
+  <rect x="456.4" y="671.15" width="82.5" height="60.5" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <ellipse cx="497.65" cy="701.4" rx="31.35" ry="19.965" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.2" />
+  <circle cx="497.65" cy="680.225" r="3" fill="#2C3E50" />
+  <line x1="497.65" y1="680.225" x2="497.65" y2="689.3" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Guest Toilet -->
+  <rect x="563.1" y="494.05" width="44.0" height="22.0" rx="3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <ellipse cx="585.1" cy="543.55" rx="21.119999999999997" ry="25.3" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.5" />
+  <ellipse cx="585.1" cy="543.55" rx="15.399999999999999" ry="18.7" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <!-- Guest Basin -->
+  <rect x="563.1" y="671.15" width="71.5" height="60.5" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <ellipse cx="598.85" cy="701.4" rx="27.17" ry="19.965" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.2" />
+  <circle cx="598.85" cy="680.225" r="3" fill="#2C3E50" />
+  <line x1="598.85" y1="680.225" x2="598.85" y2="689.3" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Shoe Cabinet -->
+  <rect x="700.05" y="994.0" width="44.0" height="165.0" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" rx="5" />
+  <line x1="704.4499999999999" y1="1010.5" x2="739.65" y2="1010.5" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1027.0" x2="739.65" y2="1027.0" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1043.5" x2="739.65" y2="1043.5" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1060.0" x2="739.65" y2="1060.0" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1076.5" x2="739.65" y2="1076.5" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1093.0" x2="739.65" y2="1093.0" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1109.5" x2="739.65" y2="1109.5" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1126.0" x2="739.65" y2="1126.0" stroke="#BDC3C7" stroke-width="1" />
+  <line x1="704.4499999999999" y1="1142.5" x2="739.65" y2="1142.5" stroke="#BDC3C7" stroke-width="1" />
+  <!-- Living Room Sofa -->
+  <rect x="991.0" y="840.0" width="99.0" height="242.0" rx="10" fill="#FDFEFE" stroke="#2C3E50" stroke-width="2" />
+  <rect x="991.0" y="840.0" width="19.8" height="242.0" rx="5" fill="#EAEDED" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="1010.8" y="840.0" width="79.2" height="19.8" rx="5" fill="#EAEDED" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="1010.8" y="1062.2" width="79.2" height="19.8" rx="5" fill="#EAEDED" stroke="#2C3E50" stroke-width="1.5" />
+  <line x1="1010.8" y1="927.2666666666667" x2="1090.0" y2="927.2666666666667" stroke="#2C3E50" stroke-width="1.2" />
+  <line x1="1010.8" y1="994.7333333333333" x2="1090.0" y2="994.7333333333333" stroke="#2C3E50" stroke-width="1.2" />
+  <!-- Coffee Table -->
+  <rect x="1134.0" y="889.5" width="66.0" height="143.0" rx="15" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <rect x="1139.5" y="895.0" width="55.0" height="132.0" rx="10" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <rect x="1156.0" y="944.5" width="22.0" height="33.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1167.0" cy="955.5" r="4" fill="#E67E22" />
+  <circle cx="1167.0" cy="966.5" r="4" fill="#E67E22" />
+  <!-- TV Console -->
+  <rect x="1299.0" y="840.0" width="33.0" height="242.0" fill="#FDFEFE" stroke="#2C3E50" stroke-width="1.8" />
+  <rect x="1307.8" y="876.3" width="6.6" height="169.39999999999998" fill="#2C3E50" stroke="#000000" stroke-width="1.5" />
+  <line x1="1299.0" y1="900.5" x2="1332.0" y2="900.5" stroke="#2C3E50" stroke-width="1" />
+  <line x1="1299.0" y1="961.0" x2="1332.0" y2="961.0" stroke="#2C3E50" stroke-width="1" />
+  <line x1="1299.0" y1="1021.5" x2="1332.0" y2="1021.5" stroke="#2C3E50" stroke-width="1" />
+  <!-- Lounge Chair -->
+  <circle cx="1024.0" cy="785.0" r="30.8" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <path d="M 999.8 771.8 A 27.5 27.5 0 0 0 1048.2 771.8" fill="none" stroke="#2C3E50" stroke-width="2" />
+  <path d="M 996.5 785.0 A 27.5 27.5 0 0 0 1051.5 33.0" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <!-- Plant -->
+  <circle cx="1304.5" cy="1120.5" r="16.5" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <path d="M 1304.5 1120.5 Q 1290.2 1108.4, 1289.1 1106.2" fill="none" stroke="#27AE60" stroke-width="2.5" />
+  <path d="M 1304.5 1120.5 Q 1315.5 1107.3, 1318.8 1105.1" fill="none" stroke="#27AE60" stroke-width="2.5" />
+  <path d="M 1304.5 1120.5 Q 1299.0 1134.8, 1296.8 1135.9" fill="none" stroke="#27AE60" stroke-width="2.5" />
+  <path d="M 1304.5 1120.5 Q 1318.8 1131.5, 1319.9 1133.7" fill="none" stroke="#27AE60" stroke-width="2.5" />
+  <!-- Kitchen Counter -->
+  <polygon points="978.35,206.4 1338.05,206.4 1338.05,272.4 1044.35,272.4 1044.35,469.85 978.35,469.85" fill="#F2F4F4" stroke="#2C3E50" stroke-width="1.8" />
+  <!-- Refrigerator -->
+  <rect x="1255.0" y="272.4" width="77.0" height="77.0" fill="#FDFEFE" stroke="#2C3E50" stroke-width="2" rx="3" />
+  <line x1="1255.0" y1="309.35999999999996" x2="1332.0" y2="309.35999999999996" stroke="#2C3E50" stroke-width="1" />
+  <rect x="1260.5" y="299.34999999999997" width="11.0" height="3.3" rx="2" fill="#2C3E50" />
+  <rect x="1260.5" y="314.75" width="11.0" height="3.3" rx="2" fill="#2C3E50" />
+  <!-- Sink -->
+  <rect x="1112.0" y="215.2" width="88.0" height="49.5" rx="5" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <rect x="1117.5" y="220.7" width="36.96" height="38.5" rx="3" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <rect x="1158.64" y="220.7" width="36.96" height="38.5" rx="3" fill="none" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1156.0" cy="218.5" r="4" fill="#2C3E50" />
+  <path d="M 1156.0 218.5 Q 1156.0 226.2, 1156.0 231.7" fill="none" stroke="#2C3E50" stroke-width="1.5" />
+  <!-- Stove -->
+  <rect x="983.85" y="326.3" width="55.0" height="88.0" rx="5" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1011.35" cy="350.94" r="14.3" fill="none" stroke="#2C3E50" stroke-width="1.2" />
+  <circle cx="1011.35" cy="350.94" r="6.6" fill="#34495E" />
+  <circle cx="1011.35" cy="389.66" r="14.3" fill="none" stroke="#2C3E50" stroke-width="1.2" />
+  <circle cx="1011.35" cy="389.66" r="6.6" fill="#34495E" />
+  <!-- Dining Table Island -->
+  <rect x="1068.0" y="554.0" width="165.0" height="88.0" rx="8" fill="#FDFEFE" stroke="#2C3E50" stroke-width="2" />
+  <rect x="1074.6" y="560.6" width="151.8" height="74.8" rx="4" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <circle cx="1117.5" cy="576.0" r="11.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1129.6" cy="569.4" r="3" fill="#FFFFFF" stroke="#2C3E50" stroke-width="0.8" />
+  <circle cx="1183.5" cy="576.0" r="11.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1195.6" cy="569.4" r="3" fill="#FFFFFF" stroke="#2C3E50" stroke-width="0.8" />
+  <circle cx="1117.5" cy="620.0" r="11.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1129.6" cy="613.4" r="3" fill="#FFFFFF" stroke="#2C3E50" stroke-width="0.8" />
+  <circle cx="1183.5" cy="620.0" r="11.0" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1" />
+  <circle cx="1195.6" cy="613.4" r="3" fill="#FFFFFF" stroke="#2C3E50" stroke-width="0.8" />
+  <!-- Bar Stools -->
+  <circle cx="1117.5" cy="529.8" r="17.6" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1117.5" cy="529.8" r="12.32" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <circle cx="1183.5" cy="529.8" r="17.6" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1183.5" cy="529.8" r="12.32" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <circle cx="1117.5" cy="666.2" r="17.6" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1117.5" cy="666.2" r="12.32" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <circle cx="1183.5" cy="666.2" r="17.6" fill="#FFFFFF" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1183.5" cy="666.2" r="12.32" fill="none" stroke="#BDC3C7" stroke-width="1" />
+  <!-- Circulation Flow Lines (动线) -->
+  <path d="M 815.0 1115.0 Q 815.0 961.0, 1035.0 961.0" fill="none" stroke="#E67E22" stroke-width="2.5" stroke-dasharray="8,5" marker-end="url(#arrow)" />
+  <path d="M 815.0 1115.0 Q 815.0 708.0, 1068.0 708.0" fill="none" stroke="#E67E22" stroke-width="2.5" stroke-dasharray="8,5" marker-end="url(#arrow)" />
+  <path d="M 1090.0 961.0 L 815.0 961.0 L 815.0 796.0 L 639.0 796.0" fill="none" stroke="#3498DB" stroke-width="2.5" stroke-dasharray="8,5" marker-end="url(#arrow-blue)" />
+  <path d="M 540.0 796.0 Q 606.0 796.0, 606.0 708.0 L 556.5 708.0" fill="none" stroke="#3498DB" stroke-width="2.5" stroke-dasharray="8,5" marker-end="url(#arrow-blue)" />
+  <!-- Room Labels -->
+  <rect x="372.0" y="924.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="452.0" y="952.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">主 卧</text>
+  <text x="452.0" y="968.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">MASTER BEDROOM</text>
+  <rect x="372.0" y="308.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="452.0" y="336.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">次 卧</text>
+  <text x="452.0" y="352.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">BEDROOM 2</text>
+  <rect x="361.0" y="572.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="441.0" y="600.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">主 卫</text>
+  <text x="441.0" y="616.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">BATHROOM 1</text>
+  <rect x="537.0" y="572.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="617.0" y="600.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">客 卫</text>
+  <text x="617.0" y="616.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">BATHROOM 2</text>
+  <rect x="416.0" y="1199.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="496.0" y="1227.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">主卧阳台</text>
+  <text x="496.0" y="1243.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">BALCONY</text>
+  <rect x="768.0" y="968.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="848.0" y="996.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">玄 关</text>
+  <text x="848.0" y="1012.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">FOYER</text>
+  <rect x="1076.0" y="935.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="1156.0" y="963.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">客 厅</text>
+  <text x="1156.0" y="979.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">LIVING ROOM</text>
+  <rect x="1076.0" y="308.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="1156.0" y="336.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">厨 房</text>
+  <text x="1156.0" y="352.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">KITCHEN</text>
+  <rect x="1076.0" y="682.0" width="160" height="52" rx="6" fill="#2C3E50" opacity="0.95" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="1156.0" y="710.0" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">餐 厅</text>
+  <text x="1156.0" y="726.0" font-size="9" font-weight="bold" fill="#BDC3C7" text-anchor="middle">DINING ROOM</text>
+  <!-- CAD Dimensions -->
+  <line x1="320.0" y1="114.0" x2="673.65" y2="114.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="180.0" x2="320.0" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="673.65" y1="180.0" x2="673.65" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="314.0" y1="120.0" x2="326.0" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="667.65" y1="120.0" x2="679.65" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="496.825" y="108.0" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">2975</text>
+  <line x1="673.65" y1="114.0" x2="686.85" y2="114.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="673.65" y1="180.0" x2="673.65" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="686.85" y1="180.0" x2="686.85" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="667.65" y1="120.0" x2="679.65" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="680.85" y1="120.0" x2="692.85" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="680.25" y="108.0" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">120</text>
+  <line x1="686.85" y1="114.0" x2="978.35" y2="114.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="686.85" y1="180.0" x2="686.85" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="978.35" y1="180.0" x2="978.35" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="680.85" y1="120.0" x2="692.85" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="972.35" y1="120.0" x2="984.35" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="832.6" y="108.0" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">2650</text>
+  <line x1="978.35" y1="114.0" x2="1338.05" y2="114.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="978.35" y1="180.0" x2="978.35" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="1338.05" y1="180.0" x2="1338.05" y2="104.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="972.35" y1="120.0" x2="984.35" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="1332.05" y1="120.0" x2="1344.05" y2="108.0" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="1158.2" y="108.0" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">3270</text>
+  <line x1="320.0" y1="59.0" x2="1338.05" y2="59.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="180.0" x2="320.0" y2="49.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="1338.05" y1="180.0" x2="1338.05" y2="49.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="314.0" y1="65.0" x2="326.0" y2="53.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="1332.05" y1="65.0" x2="1344.05" y2="53.0" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="829.025" y="53.0" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">8755 (开间)</text>
+  <line x1="254.0" y1="180.0" x2="254.0" y2="206.4" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="180.0" x2="244.0" y2="180.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="206.4" x2="244.0" y2="206.4" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="186.0" x2="260.0" y2="174.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="212.4" x2="260.0" y2="200.4" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="197.2" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 197.2)">240</text>
+  <line x1="254.0" y1="206.4" x2="254.0" y2="469.85" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="206.4" x2="244.0" y2="206.4" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="469.85" x2="244.0" y2="469.85" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="212.4" x2="260.0" y2="200.4" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="475.85" x2="260.0" y2="463.85" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="342.125" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 342.125)">2410</text>
+  <line x1="254.0" y1="469.85" x2="254.0" y2="483.05" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="469.85" x2="244.0" y2="469.85" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="483.05" x2="244.0" y2="483.05" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="475.85" x2="260.0" y2="463.85" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="489.05" x2="260.0" y2="477.05" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="480.45000000000005" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 480.45000000000005)">120</text>
+  <line x1="254.0" y1="483.05" x2="254.0" y2="748.15" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="483.05" x2="244.0" y2="483.05" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="748.15" x2="244.0" y2="748.15" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="489.05" x2="260.0" y2="477.05" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="754.15" x2="260.0" y2="742.15" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="619.6" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 619.6)">2410</text>
+  <line x1="254.0" y1="748.15" x2="254.0" y2="761.35" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="748.15" x2="244.0" y2="748.15" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="761.35" x2="244.0" y2="761.35" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="754.15" x2="260.0" y2="742.15" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="767.35" x2="260.0" y2="755.35" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="758.75" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 758.75)">120</text>
+  <line x1="254.0" y1="761.35" x2="254.0" y2="1170.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="761.35" x2="244.0" y2="761.35" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="1170.55" x2="244.0" y2="1170.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="767.35" x2="260.0" y2="755.35" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="1176.55" x2="260.0" y2="1164.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="969.95" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 969.95)">3720</text>
+  <line x1="254.0" y1="1170.55" x2="254.0" y2="1280.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="1170.55" x2="244.0" y2="1170.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="1280.55" x2="244.0" y2="1280.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="248.0" y1="1176.55" x2="260.0" y2="1164.55" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="248.0" y1="1286.55" x2="260.0" y2="1274.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="246.0" y="1229.55" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 246.0 1229.55)">1000</text>
+  <line x1="199.0" y1="180.0" x2="199.0" y2="1280.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="180.0" x2="189.0" y2="180.0" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="1280.55" x2="189.0" y2="1280.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="193.0" y1="186.0" x2="205.0" y2="174.0" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="193.0" y1="1286.55" x2="205.0" y2="1274.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="191.0" y="734.275" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle" transform="rotate(-90 191.0 734.275)">10005 (进深)</text>
+  <line x1="320.0" y1="1346.55" x2="673.65" y2="1346.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="320.0" y1="1280.55" x2="320.0" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="673.65" y1="1280.55" x2="673.65" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="314.0" y1="1352.55" x2="326.0" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="667.65" y1="1352.55" x2="679.65" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="496.825" y="1360.55" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">2975</text>
+  <line x1="673.65" y1="1346.55" x2="695.65" y2="1346.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="673.65" y1="1280.55" x2="673.65" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="695.65" y1="1280.55" x2="695.65" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="667.65" y1="1352.55" x2="679.65" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="689.65" y1="1352.55" x2="701.65" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="684.65" y="1360.55" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">200</text>
+  <line x1="695.65" y1="1346.55" x2="967.35" y2="1346.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="695.65" y1="1280.55" x2="695.65" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="967.35" y1="1280.55" x2="967.35" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="689.65" y1="1352.55" x2="701.65" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="961.35" y1="1352.55" x2="973.35" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="831.5" y="1360.55" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">2470</text>
+  <line x1="967.35" y1="1346.55" x2="1338.05" y2="1346.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="967.35" y1="1280.55" x2="967.35" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="1338.05" y1="1280.55" x2="1338.05" y2="1356.55" stroke="#E74C3C" stroke-width="1" />
+  <line x1="961.35" y1="1352.55" x2="973.35" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <line x1="1332.05" y1="1352.55" x2="1344.05" y2="1340.55" stroke="#E74C3C" stroke-width="1.5" />
+  <text x="1152.7" y="1360.55" font-size="11" font-weight="bold" fill="#E74C3C" text-anchor="middle">3370</text>
+  <!-- Compass North Arrow -->
+  <circle cx="1520" cy="220" r="40" fill="none" stroke="#2C3E50" stroke-width="1.5" />
+  <circle cx="1520" cy="220" r="36" fill="none" stroke="#BDC3C7" stroke-width="0.8" />
+  <polygon points="1520,182 1512,235 1520,228" fill="#2C3E50" />
+  <polygon points="1520,182 1528,235 1520,228" fill="#BDC3C7" stroke="#2C3E50" stroke-width="0.5" />
+  <text x="1520" y="175" font-size="14" font-weight="900" text-anchor="middle" fill="#2C3E50">N</text>
+</svg>
