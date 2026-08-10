@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apartment Furniture Layout</title>
+  <style>
+    :root {
+      --bg: #f3f3f1;
+      --ink: #111;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 20% 20%, #ffffff 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #e7e7e2 0%, transparent 45%),
+        var(--bg);
+      color: var(--ink);
+      font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+    }
+    main {
+      width: min(1100px, 96vw);
+      padding: 24px 0 40px;
+    }
+    object, img {
+      width: 100%;
+      height: auto;
+      background: #fff;
+      display: block;
+      border: 1px solid #d0d0ca;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <object data="apartment-furniture-layout.svg" type="image/svg+xml" aria-label="Apartment floor plan">
+      <img src="apartment-furniture-layout.svg" alt="Apartment floor plan furniture layout" />
+    </object>
+  </main>
+</body>
+</html>
